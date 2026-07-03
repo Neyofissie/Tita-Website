@@ -73,7 +73,7 @@ export default function App() {
     const text = itemName 
       ? `Hello, I would like to order: ${itemName}`
       : `Hello, I would like to place an order.`;
-    window.open(`https://wa.me/447533257189?text=${encodeURIComponent(text)}`, '_blank');
+    window.open(`https://wa.me/447424244858?text=${encodeURIComponent(text)}`, '_blank');
   };
 
   const cursorX = useMotionValue(-100);
@@ -713,7 +713,7 @@ export default function App() {
             <div className="flex flex-col gap-3 text-xs text-[#F2F2F2] opacity-90">
               <a href="mailto:Tita@eatablesfc.com" className="hover:text-[#A9CBA2] transition-colors">Tita@eatablesfc.com</a>
               <a href="mailto:tita@gmail.com" className="hover:text-[#A9CBA2] transition-colors">tita@gmail.com</a>
-              <a href="tel:07533257189" className="hover:text-[#A9CBA2] transition-colors">07533 257 189</a>
+              <a href="tel:07424244858" className="hover:text-[#A9CBA2] transition-colors">07424 244 858</a>
             </div>
           </div>
 
